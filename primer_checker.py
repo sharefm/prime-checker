@@ -14,5 +14,9 @@ for i in range(1000000):
     if is_prime(i):
         diffs.append(i - last_prime)
         last_prime = i
+diffs_set = set(diffs)
+for k in diffs_set:
+    print(k)
+
 
 
