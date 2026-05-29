@@ -1,2 +1,13 @@
 *.txt
 *.TXT
+*.env
+.venv
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
